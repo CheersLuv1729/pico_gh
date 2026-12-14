@@ -1,0 +1,7 @@
+[workspace]
+resolver = "3"
+members = [
+    "rp2040",
+    "rp235x",
+    "shared",
+]
